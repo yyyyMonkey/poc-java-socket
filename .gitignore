@@ -1,0 +1,24 @@
+# Java/Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment Secrets (Crucial!)
+.env
+
+# GCP/Temporary Files
+*.log
